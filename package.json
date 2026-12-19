@@ -1,0 +1,31 @@
+{
+  "name": "sprintpulse-x402",
+  "version": "1.0.0",
+  "description": "Deterministic Sprint Velocity, DORA Cycle-Time & Dependency Blocker Audit API for AI agents & engineering teams via Base USDC x402 & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "sprintpulse-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "sprint-ops",
+    "dora-metrics",
+    "cycle-time",
+    "velocity",
+    "engineering-ops",
+    "blocker-graph",
+    "ai-agent",
+    "mcp",
+    "x402",
+    "usdc"
+  ],
+  "author": "Gewenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
