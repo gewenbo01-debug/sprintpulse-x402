@@ -415,8 +415,8 @@ export async function routeRequest(req, res) {
           "Dependency graph cycle detection, critical path tracing, blast-radius ranking, stale-WIP alerts & load-balanced assignment ($0.003 Base USDC)",
         bazaarMeta: {
           method: req.method === "POST" ? "POST" : "GET",
-          queryParams: { sample: "true" },
-          bodyParams: { sample: true },
+          queryParams: { mode: "critical-path", sample: "true" },
+          bodyParams: { mode: "critical-path", wipLimitPerEngineer: 2, sample: true },
           outputExample: getSampleBlockers(),
         },
         validateInput: () => {
