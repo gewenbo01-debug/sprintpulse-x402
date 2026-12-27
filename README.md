@@ -1,5 +1,7 @@
 # SprintPulse x402
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-sprintpulse-x402-50cb6b81/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-sprintpulse-x402-50cb6b81)
+
 Zero-dependency pure-Node **Sprint Velocity Forecasting**, **DORA Cycle-Time Bottleneck Audit**, and **Dependency Blocker Graph & Load-Balanced Assignment** API + Streamable HTTP / `stdio` MCP Server.
 
 ## Links
